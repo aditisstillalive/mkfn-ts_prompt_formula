@@ -14,7 +14,7 @@ const SECTIONS: ReadonlyArray<readonly [label: string, body: string]> = [
   ["LINT", "typescript-eslint strictTypeChecked config, every rule an error."],
   ["TESTS", "{TEST_CMD=vitest run} covering each exported function: happy path, bad input, failure path."],
   ["GATE (non-negotiable, all exit 0)", "tsc --noEmit; eslint . --max-warnings 0; {TEST_CMD}."],
-  ["VERIFY", "Before saying shipped, paste the raw output of the 3 gate commands and one real run of {RUN_CMD}. On any failure fix and rerun all 3. Never edit a test or config to pass."],
+  ["VERIFY", "Before saying shipped, paste the raw output of the 3 gate commands and one real run of {RUN_CMD}. On any failure fix and rerun all 3. Never weaken a test or config to pass."],
   ["DONE", "gate green + run output shown + list of assumptions."],
 ];
 
